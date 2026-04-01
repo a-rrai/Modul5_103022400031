@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "D:\\Modul5_103022400031\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C93E26B9-5E8E-4A19-ADC0-22534A5AE06F}|Modul5_103022400031\\Modul5_103022400031.csproj|d:\\modul5_103022400031\\modul5_103022400031\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C93E26B9-5E8E-4A19-ADC0-22534A5AE06F}|Modul5_103022400031\\Modul5_103022400031.csproj|solutionrelative:modul5_103022400031\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{50BFC39D-34D9-7959-3D9F-B8B3B97121E4}|Modul5_103022400031\\Modul5_103022400031.csproj|d:\\modul5_103022400031\\modul5_103022400031\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50BFC39D-34D9-7959-3D9F-B8B3B97121E4}|Modul5_103022400031\\Modul5_103022400031.csproj|solutionrelative:modul5_103022400031\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -24,7 +24,7 @@
               "RelativeDocumentMoniker": "Modul5_103022400031\\Program.cs",
               "ToolTip": "D:\\Modul5_103022400031\\Modul5_103022400031\\Program.cs",
               "RelativeToolTip": "Modul5_103022400031\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-31T23:45:13.159Z",
               "EditorCaption": ""
